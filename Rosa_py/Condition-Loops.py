@@ -19,3 +19,9 @@ for name in names:
   
 for name in names[0:1]:
     print ('fuck you, ' + name) # Basic for loop
+
+#  if you want to repeat an action exactly n times
+n = 10
+for i in range(n):
+  print (i)
+
